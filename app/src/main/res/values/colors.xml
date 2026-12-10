@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand">#0E7C86</color>
+    <color name="brand_dark">#063E43</color>
+    <color name="brand_light">#15C3CF</color>
+    <color name="sun">#FFC93C</color>
+    <color name="sun_soft">#FFF1C7</color>
+    <color name="ink">#101828</color>
+    <color name="muted">#5D6879</color>
+    <color name="line">#E3EAEE</color>
+    <color name="white">#FFFFFF</color>
+</resources>
